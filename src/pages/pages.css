@@ -1,0 +1,80 @@
+/* Products */
+.page-products .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; margin-top: 20px; }
+.page-products .item { display: flex; flex-direction: column; gap: 10px; padding: 14px; }
+.page-products .name { font-weight: 600; color: var(--ink); text-decoration: none; }
+.page-products .price { font-size: 1.25rem; font-weight: 700; }
+.page-products qasimha-widget { font-size: 0.85rem; min-height: 1.6em; }
+.page-products .btn { margin-top: auto; }
+
+/* Product */
+.page-product .back { display: inline-block; margin-bottom: 16px; text-decoration: none; }
+.page-product .layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+@media (max-width: 720px) { .page-product .layout { grid-template-columns: 1fr; } }
+.page-product .info { display: flex; flex-direction: column; gap: 12px; }
+.page-product .price { font-size: 1.8rem; font-weight: 700; }
+.page-product .hint { font-size: 0.8rem; margin: 0; }
+.page-product .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.page-product .faq { margin-top: 32px; max-width: 720px; }
+
+/* Cart */
+.page-cart .empty { text-align: center; }
+.page-cart .layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+@media (max-width: 800px) { .page-cart .layout { grid-template-columns: 1fr; } }
+.page-cart .lines { display: flex; flex-direction: column; gap: 14px; }
+.page-cart .line { display: flex; align-items: center; gap: 14px; }
+.page-cart .line-art { width: 90px; flex: none; }
+.page-cart .grow { flex: 1; display: flex; flex-direction: column; gap: 4px; }
+.page-cart .name { font-weight: 600; }
+.page-cart .qty { display: flex; align-items: center; gap: 10px; }
+.page-cart .qty button { width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--line); background: #fff; cursor: pointer; }
+.page-cart .summary { display: flex; flex-direction: column; gap: 12px; }
+.page-cart .row { display: flex; justify-content: space-between; }
+.page-cart .side { display: flex; flex-direction: column; gap: 16px; }
+.page-cart .benefits { border-radius: 20px; padding: 20px 18px; }
+.page-cart .benefits:has(qasimha-widget[hidden]) { display: none; }
+.page-cart .benefits h2 { font-size: 1.2rem; margin: 0 0 14px; }
+.page-cart .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.page-cart .total { font-weight: 700; font-size: 1.15rem; border-top: 1px solid var(--line); padding-top: 12px; }
+
+/* Checkout */
+.page-checkout .layout { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 20px; align-items: start; }
+@media (max-width: 860px) { .page-checkout .layout { grid-template-columns: 1fr; } }
+.page-checkout .col { display: flex; flex-direction: column; gap: 20px; }
+.page-checkout .form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 520px) { .page-checkout .form { grid-template-columns: 1fr; } }
+.page-checkout .form label { display: flex; flex-direction: column; gap: 4px; font-size: 0.85rem; color: var(--muted); }
+.page-checkout .form input { padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; font: inherit; color: var(--ink); }
+.page-checkout .methods { display: flex; flex-direction: column; gap: 10px; }
+.page-checkout .method { display: flex; flex-direction: row; align-items: center; gap: 12px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; color: var(--ink); font-size: 1rem; cursor: pointer; }
+.page-checkout .method.selected { border-color: var(--brand); box-shadow: 0 0 0 1px var(--brand); }
+.page-checkout .small { font-size: 0.8rem; }
+.page-checkout .summary { display: flex; flex-direction: column; gap: 10px; position: sticky; top: 84px; }
+.page-checkout .row { display: flex; justify-content: space-between; gap: 12px; }
+.page-checkout .total { font-weight: 700; font-size: 1.15rem; border-top: 1px solid var(--line); padding-top: 10px; }
+.page-checkout .mode { border: 1px dashed var(--line); border-radius: 10px; padding: 8px 12px; display: flex; flex-direction: column; gap: 4px; }
+.page-checkout .mode legend { font-size: 0.8rem; color: var(--muted); padding: 0 4px; }
+.page-checkout .mode label { display: flex; flex-direction: row; align-items: center; gap: 8px; color: var(--ink); font-size: 0.9rem; }
+.page-checkout .btn[disabled] { opacity: 0.5; cursor: not-allowed; }
+
+/* Return */
+.page-return .center { text-align: center; }
+.page-return .result { display: flex; flex-direction: column; gap: 18px; max-width: 720px; margin: 0 auto; }
+.page-return .step { display: flex; gap: 14px; align-items: flex-start; }
+.page-return .num { flex: none; width: 28px; height: 28px; border-radius: 999px; background: var(--brand); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; }
+.page-return .grow { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+.page-return .small { font-size: 0.8rem; margin: 6px 0 0; }
+.page-return dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 0; }
+.page-return dt { color: var(--muted); }
+.page-return dd { margin: 0; font-weight: 500; overflow-wrap: anywhere; }
+.page-return .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+/* How to integrate (always English, left-to-right) */
+.page-integration { display: block; text-align: left; }
+.page-integration .flow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 16px 0; font-weight: 500; }
+.page-integration .arrow { color: var(--brand); }
+.page-integration .step { margin-bottom: 16px; }
+.page-integration .head { display: flex; gap: 14px; }
+.page-integration .head h2 { margin: 0; }
+.page-integration .head p { margin: 4px 0 0; }
+.page-integration .num { flex: none; width: 30px; height: 30px; border-radius: 999px; background: var(--brand); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; }
+.page-integration .file { margin-top: 12px; font-size: 0.8rem; color: var(--muted); direction: ltr; text-align: left; font-family: ui-monospace, monospace; }

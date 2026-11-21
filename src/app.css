@@ -1,0 +1,18 @@
+.top { background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; }
+.top .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; flex-wrap: wrap; }
+.top .logo { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 1.1rem; color: var(--ink); text-decoration: none; }
+.top .logo-mark { color: var(--brand); }
+.top .logo-sub { font-weight: 500; font-size: 0.75rem; color: var(--muted); background: #f1f5f4; padding: 2px 8px; border-radius: 999px; }
+.top nav { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.top nav a { color: var(--ink); text-decoration: none; padding: 8px 12px; border-radius: 8px; }
+.top nav a.active { background: #ecf5f2; color: var(--brand); }
+.top .count { background: var(--brand); color: #fff; border-radius: 999px; padding: 0 7px; font-size: 0.8rem; margin-inline-start: 4px; }
+.top .lang { border: 1px solid var(--line); background: #fff; border-radius: 8px; padding: 6px 12px; cursor: pointer; }
+.mode-banner { background: #fff7ed; color: #9a3412; font-size: 0.85rem; padding: 6px 0; border-bottom: 1px solid #fed7aa; }
+.mode-banner.mode-live { background: #ecfdf5; color: #065f46; border-color: #a7f3d0; }
+main.page { padding-top: 24px; padding-bottom: 40px; min-height: 60vh; }
+footer.foot { padding-bottom: 32px; font-size: 0.85rem; }
+
+code {
+  unicode-bidi: isolate;
+}
