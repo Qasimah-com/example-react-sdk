@@ -12,13 +12,13 @@ const STEPS: Step[] = [
     title: 'Install the package',
     body: 'One browser package. It never holds a secret key.',
     file: 'terminal',
-    code: `npm install @qasimha/react`,
+    code: `npm install @qasimha/react-sdk`,
   },
   {
     title: 'Configure the SDK from your backend',
     body: 'Your backend returns the publishable key (pk_…), the language and the return URLs. The provider renders its fallback until the config is loaded.',
     file: 'main.tsx',
-    code: `import { QasimhaProvider, type QasimhaConfig } from '@qasimha/react';
+    code: `import { QasimhaProvider, type QasimhaConfig } from '@qasimha/react-sdk';
 
 const loadConfig = (): Promise<QasimhaConfig> =>
   fetch('/api/qasimha/config').then((r) => r.json());
@@ -39,7 +39,7 @@ createRoot(document.getElementById('root')!).render(
     title: 'Show the Qasimha widget on product and cart pages',
     body: 'The SDK loads and configures the widget from the same config. It fetches the plans with the publishable key and renders nothing when the amount is out of range.',
     file: 'ProductPage.tsx',
-    code: `import { QasimhaWidget } from '@qasimha/react';
+    code: `import { QasimhaWidget } from '@qasimha/react-sdk';
 // config from your backend: { ..., widget: { scriptUrl: 'https://…/qasimha-widget.js' } }
 
 <QasimhaWidget type="summary" amount={product.price} />
@@ -50,7 +50,7 @@ createRoot(document.getElementById('root')!).render(
     title: 'Add Qasimha as a payment method and the pay button',
     body: 'On click the SDK calls your createSession, which asks your backend to create the session, then opens the hosted checkout.',
     file: 'CheckoutPage.tsx',
-    code: `import { QasimhaPaymentOption, QasimhaPayButton, useQasimhaCheckout } from '@qasimha/react';
+    code: `import { QasimhaPaymentOption, QasimhaPayButton, useQasimhaCheckout } from '@qasimha/react-sdk';
 
 <QasimhaPaymentOption amount={total} selected={payWithQasimha} onSelectedChange={setPayWithQasimha} />
 
@@ -94,7 +94,7 @@ app.post('/api/checkout', async (req, res) => {
     title: 'Read the outcome on the return page, then confirm it on the server',
     body: 'The return URL is a navigation, not a proof. Treat the order as paid only after your server reads it with orders.get.',
     file: 'ReturnPage.tsx',
-    code: `import { useQasimhaReturn } from '@qasimha/react';
+    code: `import { useQasimhaReturn } from '@qasimha/react-sdk';
 
 function ReturnPage() {
   const qasimha = useQasimhaReturn();

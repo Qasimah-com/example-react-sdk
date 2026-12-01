@@ -12,7 +12,7 @@ export default defineConfig({
   plugins: [react()],
   resolve: {
     alias: {
-      '@qasimha/react': fileURLToPath(new URL('../packages/qasimha-react/src/index.ts', import.meta.url)),
+      '@qasimha/react-sdk': fileURLToPath(new URL('../packages/qasimha-react/src/index.ts', import.meta.url)),
     },
   },
   server: { port, strictPort: true, host: 'localhost', proxy },

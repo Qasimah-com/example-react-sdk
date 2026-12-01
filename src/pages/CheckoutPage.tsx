@@ -5,7 +5,7 @@ import {
   QasimhaWidget,
   type CheckoutResult,
   type Presentation,
-} from '@qasimha/react';
+} from '@qasimha/react-sdk';
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { useLanguage } from '../language';

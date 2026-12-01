@@ -1,4 +1,4 @@
-import { QasimhaProvider, type QasimhaConfig } from '@qasimha/react';
+import { QasimhaProvider, type QasimhaConfig } from '@qasimha/react-sdk';
 import { StrictMode, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router';

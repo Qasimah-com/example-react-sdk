@@ -1,4 +1,4 @@
-import { QasimhaAmount, QasimhaWidget } from '@qasimha/react';
+import { QasimhaAmount, QasimhaWidget } from '@qasimha/react-sdk';
 import { Link } from 'react-router';
 import { useLanguage } from '../language';
 import { useStore } from '../store';

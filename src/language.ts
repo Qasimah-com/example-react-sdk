@@ -1,4 +1,4 @@
-import { useQasimha, type Language } from '@qasimha/react';
+import { useQasimha, type Language } from '@qasimha/react-sdk';
 import { useCallback } from 'react';
 
 const KEY = 'demo-store-language';

@@ -1,4 +1,4 @@
-import { QasimhaAmount, useQasimhaReturn } from '@qasimha/react';
+import { QasimhaAmount, useQasimhaReturn } from '@qasimha/react-sdk';
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
 import { useLanguage } from '../language';

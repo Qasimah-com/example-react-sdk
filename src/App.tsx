@@ -73,7 +73,7 @@ export function App() {
         </Suspense>
       </main>
       <footer className="container foot muted">
-        {i18n.t('هذا متجر تجريبي يوضح استخدام', 'A demo store showing')} <code dir="ltr">@qasimha/react</code>
+        {i18n.t('هذا متجر تجريبي يوضح استخدام', 'A demo store showing')} <code dir="ltr">@qasimha/react-sdk</code>
       </footer>
     </>
   );

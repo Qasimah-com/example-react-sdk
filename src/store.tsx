@@ -1,4 +1,4 @@
-import type { CheckoutSession } from '@qasimha/react';
+import type { CheckoutSession } from '@qasimha/react-sdk';
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 
 export interface Product {
